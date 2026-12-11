@@ -2,7 +2,7 @@
   "nameEnUS": "Pokémon Legends: Z-A",
   "id": "950a7fea-32c9-428e-a1a0-580c6cb26641",
   "hardware": "Nintendo Switch",
-  "timestamp": 1793250000,
+  "timestamp": 1796907600,
   "name": {
     "en-US": "Pokémon Legends: Z-A",
     "ja-JP": "Pokémon LEGENDS Z-A",
@@ -1935,6 +1935,447 @@
       }
     },
     {
+      "id": "5e411477-0b22-4acd-9baa-ce5ff65a4b05",
+      "name": {
+        "en-US": "Mega Dimension",
+        "ja-JP": "M次元ラッシュ",
+        "en-GB": "Mega Dimension",
+        "fr-FR": "Mega Dimension",
+        "fr-CA": "Mega Dimension",
+        "de-DE": "Mega Dimension",
+        "nl-NL": "Mega Dimension",
+        "it-IT": "Mega Dimension",
+        "pt-PT": "Mega Dimension",
+        "pt-BR": "Mega Dimension",
+        "es-ES": "Mega Dimension",
+        "es-MX": "Mega Dimension",
+        "ru-RU": "Mega Dimension",
+        "ko-KR": "Mega Dimension",
+        "zh-CN": "Mega Dimension",
+        "zh-TW": "Mega Dimension"
+      }
+    },
+    {
+      "id": "459cf73f-c0ae-4204-8879-e0cf4b387c4a",
+      "name": {
+        "en-US": "Ansha",
+        "ja-JP": "アンシャ",
+        "en-GB": "Ansha",
+        "fr-FR": "Ansha",
+        "fr-CA": "Ansha",
+        "de-DE": "Ansha",
+        "nl-NL": "Ansha",
+        "it-IT": "Ansha",
+        "pt-PT": "Ansha",
+        "pt-BR": "Ansha",
+        "es-ES": "Ansha",
+        "es-MX": "Ansha",
+        "ru-RU": "Ansha",
+        "ko-KR": "Ansha",
+        "zh-CN": "Ansha",
+        "zh-TW": "Ansha"
+      }
+    },
+    {
+      "id": "be3f16a0-3aa3-404c-8303-e879d0159de8",
+      "name": {
+        "en-US": "Ansha's Donuts",
+        "ja-JP": "アンシャのドーナツ屋",
+        "en-GB": "Ansha's Donuts",
+        "fr-FR": "Ansha's Donuts",
+        "fr-CA": "Ansha's Donuts",
+        "de-DE": "Ansha's Donuts",
+        "nl-NL": "Ansha's Donuts",
+        "it-IT": "Ansha's Donuts",
+        "pt-PT": "Ansha's Donuts",
+        "pt-BR": "Ansha's Donuts",
+        "es-ES": "Ansha's Donuts",
+        "es-MX": "Ansha's Donuts",
+        "ru-RU": "Ansha's Donuts",
+        "ko-KR": "Ansha's Donuts",
+        "zh-CN": "Ansha's Donuts",
+        "zh-TW": "Ansha's Donuts"
+      }
+    },
+    {
+      "id": "bd6af9e3-5452-4772-8678-c2b2887fb8fa",
+      "name": {
+        "en-US": "Donut's Ready!",
+        "ja-JP": "ドーナツ完成！",
+        "en-GB": "Donut's Ready!",
+        "fr-FR": "Donut's Ready!",
+        "fr-CA": "Donut's Ready!",
+        "de-DE": "Donut's Ready!",
+        "nl-NL": "Donut's Ready!",
+        "it-IT": "Donut's Ready!",
+        "pt-PT": "Donut's Ready!",
+        "pt-BR": "Donut's Ready!",
+        "es-ES": "Donut's Ready!",
+        "es-MX": "Donut's Ready!",
+        "ru-RU": "Donut's Ready!",
+        "ko-KR": "Donut's Ready!",
+        "zh-CN": "Donut's Ready!",
+        "zh-TW": "Donut's Ready!"
+      }
+    },
+    {
+      "id": "2ddccec8-7a08-4722-8b0d-d0b3ae713004",
+      "name": {
+        "en-US": "Hyperspace Hole",
+        "ja-JP": "いじげんホール",
+        "en-GB": "Hyperspace Hole",
+        "fr-FR": "Hyperspace Hole",
+        "fr-CA": "Hyperspace Hole",
+        "de-DE": "Hyperspace Hole",
+        "nl-NL": "Hyperspace Hole",
+        "it-IT": "Hyperspace Hole",
+        "pt-PT": "Hyperspace Hole",
+        "pt-BR": "Hyperspace Hole",
+        "es-ES": "Hyperspace Hole",
+        "es-MX": "Hyperspace Hole",
+        "ru-RU": "Hyperspace Hole",
+        "ko-KR": "Hyperspace Hole",
+        "zh-CN": "Hyperspace Hole",
+        "zh-TW": "Hyperspace Hole"
+      }
+    },
+    {
+      "id": "bf68821c-6951-454a-a2fa-baf775cb7677",
+      "name": {
+        "en-US": "Hyperspace Lumiose",
+        "ja-JP": "異次元ミアレ",
+        "en-GB": "Hyperspace Lumiose",
+        "fr-FR": "Hyperspace Lumiose",
+        "fr-CA": "Hyperspace Lumiose",
+        "de-DE": "Hyperspace Lumiose",
+        "nl-NL": "Hyperspace Lumiose",
+        "it-IT": "Hyperspace Lumiose",
+        "pt-PT": "Hyperspace Lumiose",
+        "pt-BR": "Hyperspace Lumiose",
+        "es-ES": "Hyperspace Lumiose",
+        "es-MX": "Hyperspace Lumiose",
+        "ru-RU": "Hyperspace Lumiose",
+        "ko-KR": "Hyperspace Lumiose",
+        "zh-CN": "Hyperspace Lumiose",
+        "zh-TW": "Hyperspace Lumiose"
+      }
+    },
+    {
+      "id": "1d39b38f-d718-42fa-af40-bc9acd21781b",
+      "name": {
+        "en-US": "Battle! (Hyperspace Lumiose Pokémon)",
+        "ja-JP": "戦闘！異次元ミアレのポケモン",
+        "en-GB": "Battle! (Hyperspace Lumiose Pokémon)",
+        "fr-FR": "Battle! (Hyperspace Lumiose Pokémon)",
+        "fr-CA": "Battle! (Hyperspace Lumiose Pokémon)",
+        "de-DE": "Battle! (Hyperspace Lumiose Pokémon)",
+        "nl-NL": "Battle! (Hyperspace Lumiose Pokémon)",
+        "it-IT": "Battle! (Hyperspace Lumiose Pokémon)",
+        "pt-PT": "Battle! (Hyperspace Lumiose Pokémon)",
+        "pt-BR": "Battle! (Hyperspace Lumiose Pokémon)",
+        "es-ES": "Battle! (Hyperspace Lumiose Pokémon)",
+        "es-MX": "Battle! (Hyperspace Lumiose Pokémon)",
+        "ru-RU": "Battle! (Hyperspace Lumiose Pokémon)",
+        "ko-KR": "Battle! (Hyperspace Lumiose Pokémon)",
+        "zh-CN": "Battle! (Hyperspace Lumiose Pokémon)",
+        "zh-TW": "Battle! (Hyperspace Lumiose Pokémon)"
+      }
+    },
+    {
+      "id": "1153cb0d-29f1-4f61-b23e-39f4f49a804e",
+      "name": {
+        "en-US": "Hyperspace Mission Commencing!",
+        "ja-JP": "DIM MISSION START!",
+        "en-GB": "Hyperspace Mission Commencing!",
+        "fr-FR": "Hyperspace Mission Commencing!",
+        "fr-CA": "Hyperspace Mission Commencing!",
+        "de-DE": "Hyperspace Mission Commencing!",
+        "nl-NL": "Hyperspace Mission Commencing!",
+        "it-IT": "Hyperspace Mission Commencing!",
+        "pt-PT": "Hyperspace Mission Commencing!",
+        "pt-BR": "Hyperspace Mission Commencing!",
+        "es-ES": "Hyperspace Mission Commencing!",
+        "es-MX": "Hyperspace Mission Commencing!",
+        "ru-RU": "Hyperspace Mission Commencing!",
+        "ko-KR": "Hyperspace Mission Commencing!",
+        "zh-CN": "Hyperspace Mission Commencing!",
+        "zh-TW": "Hyperspace Mission Commencing!"
+      }
+    },
+    {
+      "id": "4a1b6c1b-0efb-4b32-8ea4-bf34534193d9",
+      "name": {
+        "en-US": "Successor Korrina",
+        "ja-JP": "継承者コルニ",
+        "en-GB": "Successor Korrina",
+        "fr-FR": "Successor Korrina",
+        "fr-CA": "Successor Korrina",
+        "de-DE": "Successor Korrina",
+        "nl-NL": "Successor Korrina",
+        "it-IT": "Successor Korrina",
+        "pt-PT": "Successor Korrina",
+        "pt-BR": "Successor Korrina",
+        "es-ES": "Successor Korrina",
+        "es-MX": "Successor Korrina",
+        "ru-RU": "Successor Korrina",
+        "ko-KR": "Successor Korrina",
+        "zh-CN": "Successor Korrina",
+        "zh-TW": "Successor Korrina"
+      }
+    },
+    {
+      "id": "501d3999-afb1-429d-adc3-10e4647323a7",
+      "name": {
+        "en-US": "Battle! (Hyperspace Lumiose Alpha)",
+        "ja-JP": "戦闘！異次元ミアレのオヤブン",
+        "en-GB": "Battle! (Hyperspace Lumiose Alpha)",
+        "fr-FR": "Battle! (Hyperspace Lumiose Alpha)",
+        "fr-CA": "Battle! (Hyperspace Lumiose Alpha)",
+        "de-DE": "Battle! (Hyperspace Lumiose Alpha)",
+        "nl-NL": "Battle! (Hyperspace Lumiose Alpha)",
+        "it-IT": "Battle! (Hyperspace Lumiose Alpha)",
+        "pt-PT": "Battle! (Hyperspace Lumiose Alpha)",
+        "pt-BR": "Battle! (Hyperspace Lumiose Alpha)",
+        "es-ES": "Battle! (Hyperspace Lumiose Alpha)",
+        "es-MX": "Battle! (Hyperspace Lumiose Alpha)",
+        "ru-RU": "Battle! (Hyperspace Lumiose Alpha)",
+        "ko-KR": "Battle! (Hyperspace Lumiose Alpha)",
+        "zh-CN": "Battle! (Hyperspace Lumiose Alpha)",
+        "zh-TW": "Battle! (Hyperspace Lumiose Alpha)"
+      }
+    },
+    {
+      "id": "21c88a6c-14dd-45fa-a2f6-5f6498a8baa0",
+      "name": {
+        "en-US": "Hyperspace Mission Complete!",
+        "ja-JP": "DIM MISSION COMPLETE!",
+        "en-GB": "Hyperspace Mission Complete!",
+        "fr-FR": "Hyperspace Mission Complete!",
+        "fr-CA": "Hyperspace Mission Complete!",
+        "de-DE": "Hyperspace Mission Complete!",
+        "nl-NL": "Hyperspace Mission Complete!",
+        "it-IT": "Hyperspace Mission Complete!",
+        "pt-PT": "Hyperspace Mission Complete!",
+        "pt-BR": "Hyperspace Mission Complete!",
+        "es-ES": "Hyperspace Mission Complete!",
+        "es-MX": "Hyperspace Mission Complete!",
+        "ru-RU": "Hyperspace Mission Complete!",
+        "ko-KR": "Hyperspace Mission Complete!",
+        "zh-CN": "Hyperspace Mission Complete!",
+        "zh-TW": "Hyperspace Mission Complete!"
+      }
+    },
+    {
+      "id": "f55e0d76-de40-48bf-bc24-c9f92d056efc",
+      "name": {
+        "en-US": "Operation Mega Donut",
+        "ja-JP": "メガドーナツ大作戦",
+        "en-GB": "Operation Mega Donut",
+        "fr-FR": "Operation Mega Donut",
+        "fr-CA": "Operation Mega Donut",
+        "de-DE": "Operation Mega Donut",
+        "nl-NL": "Operation Mega Donut",
+        "it-IT": "Operation Mega Donut",
+        "pt-PT": "Operation Mega Donut",
+        "pt-BR": "Operation Mega Donut",
+        "es-ES": "Operation Mega Donut",
+        "es-MX": "Operation Mega Donut",
+        "ru-RU": "Operation Mega Donut",
+        "ko-KR": "Operation Mega Donut",
+        "zh-CN": "Operation Mega Donut",
+        "zh-TW": "Operation Mega Donut"
+      }
+    },
+    {
+      "id": "aa5ef8be-a610-47a6-8c2b-8a3c8b143910",
+      "name": {
+        "en-US": "Lingering",
+        "ja-JP": "名残",
+        "en-GB": "Lingering",
+        "fr-FR": "Lingering",
+        "fr-CA": "Lingering",
+        "de-DE": "Lingering",
+        "nl-NL": "Lingering",
+        "it-IT": "Lingering",
+        "pt-PT": "Lingering",
+        "pt-BR": "Lingering",
+        "es-ES": "Lingering",
+        "es-MX": "Lingering",
+        "ru-RU": "Lingering",
+        "ko-KR": "Lingering",
+        "zh-CN": "Lingering",
+        "zh-TW": "Lingering"
+      }
+    },
+    {
+      "id": "20daf0d7-a4de-4e4e-b0e6-ea61347fc944",
+      "name": {
+        "en-US": "Battle! (Rogue Mega Darkrai)",
+        "ja-JP": "戦闘！暴走メガダークライ",
+        "en-GB": "Battle! (Rogue Mega Darkrai)",
+        "fr-FR": "Battle! (Rogue Mega Darkrai)",
+        "fr-CA": "Battle! (Rogue Mega Darkrai)",
+        "de-DE": "Battle! (Rogue Mega Darkrai)",
+        "nl-NL": "Battle! (Rogue Mega Darkrai)",
+        "it-IT": "Battle! (Rogue Mega Darkrai)",
+        "pt-PT": "Battle! (Rogue Mega Darkrai)",
+        "pt-BR": "Battle! (Rogue Mega Darkrai)",
+        "es-ES": "Battle! (Rogue Mega Darkrai)",
+        "es-MX": "Battle! (Rogue Mega Darkrai)",
+        "ru-RU": "Battle! (Rogue Mega Darkrai)",
+        "ko-KR": "Battle! (Rogue Mega Darkrai)",
+        "zh-CN": "Battle! (Rogue Mega Darkrai)",
+        "zh-TW": "Battle! (Rogue Mega Darkrai)"
+      }
+    },
+    {
+      "id": "4ee391fd-c5dc-4496-a1c1-854f6782de3f",
+      "name": {
+        "en-US": "I'll Go with You (Reprise)",
+        "ja-JP": "きみとゆく -reprise-",
+        "en-GB": "I'll Go with You (Reprise)",
+        "fr-FR": "I'll Go with You (Reprise)",
+        "fr-CA": "I'll Go with You (Reprise)",
+        "de-DE": "I'll Go with You (Reprise)",
+        "nl-NL": "I'll Go with You (Reprise)",
+        "it-IT": "I'll Go with You (Reprise)",
+        "pt-PT": "I'll Go with You (Reprise)",
+        "pt-BR": "I'll Go with You (Reprise)",
+        "es-ES": "I'll Go with You (Reprise)",
+        "es-MX": "I'll Go with You (Reprise)",
+        "ru-RU": "I'll Go with You (Reprise)",
+        "ko-KR": "I'll Go with You (Reprise)",
+        "zh-CN": "I'll Go with You (Reprise)",
+        "zh-TW": "I'll Go with You (Reprise)"
+      }
+    },
+    {
+      "id": "e102c4cf-eb83-43ae-84d6-2e721471eb5a",
+      "name": {
+        "en-US": "Red Orb / Blue Orb",
+        "ja-JP": "べにいろのたま・あいいろのたま",
+        "en-GB": "Red Orb / Blue Orb",
+        "fr-FR": "Red Orb / Blue Orb",
+        "fr-CA": "Red Orb / Blue Orb",
+        "de-DE": "Red Orb / Blue Orb",
+        "nl-NL": "Red Orb / Blue Orb",
+        "it-IT": "Red Orb / Blue Orb",
+        "pt-PT": "Red Orb / Blue Orb",
+        "pt-BR": "Red Orb / Blue Orb",
+        "es-ES": "Red Orb / Blue Orb",
+        "es-MX": "Red Orb / Blue Orb",
+        "ru-RU": "Red Orb / Blue Orb",
+        "ko-KR": "Red Orb / Blue Orb",
+        "zh-CN": "Red Orb / Blue Orb",
+        "zh-TW": "Red Orb / Blue Orb"
+      }
+    },
+    {
+      "id": "d449fb86-71e6-46ff-9990-aa7fba089ea2",
+      "name": {
+        "en-US": "Obtained an Orb!",
+        "ja-JP": "たまを手に入れた！",
+        "en-GB": "Obtained an Orb!",
+        "fr-FR": "Obtained an Orb!",
+        "fr-CA": "Obtained an Orb!",
+        "de-DE": "Obtained an Orb!",
+        "nl-NL": "Obtained an Orb!",
+        "it-IT": "Obtained an Orb!",
+        "pt-PT": "Obtained an Orb!",
+        "pt-BR": "Obtained an Orb!",
+        "es-ES": "Obtained an Orb!",
+        "es-MX": "Obtained an Orb!",
+        "ru-RU": "Obtained an Orb!",
+        "ko-KR": "Obtained an Orb!",
+        "zh-CN": "Obtained an Orb!",
+        "zh-TW": "Obtained an Orb!"
+      }
+    },
+    {
+      "id": "96e737e0-b63d-4feb-9cbc-3357389d9aa8",
+      "name": {
+        "en-US": "Rayquaza Appears!",
+        "ja-JP": "レックウザ光臨！",
+        "en-GB": "Rayquaza Appears!",
+        "fr-FR": "Rayquaza Appears!",
+        "fr-CA": "Rayquaza Appears!",
+        "de-DE": "Rayquaza Appears!",
+        "nl-NL": "Rayquaza Appears!",
+        "it-IT": "Rayquaza Appears!",
+        "pt-PT": "Rayquaza Appears!",
+        "pt-BR": "Rayquaza Appears!",
+        "es-ES": "Rayquaza Appears!",
+        "es-MX": "Rayquaza Appears!",
+        "ru-RU": "Rayquaza Appears!",
+        "ko-KR": "Rayquaza Appears!",
+        "zh-CN": "Rayquaza Appears!",
+        "zh-TW": "Rayquaza Appears!"
+      }
+    },
+    {
+      "id": "cddeee6c-9fef-4196-8e1c-b3b185ad3698",
+      "name": {
+        "en-US": "Battle! (Rogue Mega Rayquaza)",
+        "ja-JP": "戦闘！暴走メガレックウザ",
+        "en-GB": "Battle! (Rogue Mega Rayquaza)",
+        "fr-FR": "Battle! (Rogue Mega Rayquaza)",
+        "fr-CA": "Battle! (Rogue Mega Rayquaza)",
+        "de-DE": "Battle! (Rogue Mega Rayquaza)",
+        "nl-NL": "Battle! (Rogue Mega Rayquaza)",
+        "it-IT": "Battle! (Rogue Mega Rayquaza)",
+        "pt-PT": "Battle! (Rogue Mega Rayquaza)",
+        "pt-BR": "Battle! (Rogue Mega Rayquaza)",
+        "es-ES": "Battle! (Rogue Mega Rayquaza)",
+        "es-MX": "Battle! (Rogue Mega Rayquaza)",
+        "ru-RU": "Battle! (Rogue Mega Rayquaza)",
+        "ko-KR": "Battle! (Rogue Mega Rayquaza)",
+        "zh-CN": "Battle! (Rogue Mega Rayquaza)",
+        "zh-TW": "Battle! (Rogue Mega Rayquaza)"
+      }
+    },
+    {
+      "id": "caa0b4b0-ee00-4e2e-8b60-091f228c9519",
+      "name": {
+        "en-US": "The Greatest Gift",
+        "ja-JP": "最高の贈りもの",
+        "en-GB": "The Greatest Gift",
+        "fr-FR": "The Greatest Gift",
+        "fr-CA": "The Greatest Gift",
+        "de-DE": "The Greatest Gift",
+        "nl-NL": "The Greatest Gift",
+        "it-IT": "The Greatest Gift",
+        "pt-PT": "The Greatest Gift",
+        "pt-BR": "The Greatest Gift",
+        "es-ES": "The Greatest Gift",
+        "es-MX": "The Greatest Gift",
+        "ru-RU": "The Greatest Gift",
+        "ko-KR": "The Greatest Gift",
+        "zh-CN": "The Greatest Gift",
+        "zh-TW": "The Greatest Gift"
+      }
+    },
+    {
+      "id": "21f9b8d3-d4b9-4fa1-ae58-0af61847d54d",
+      "name": {
+        "en-US": "Ansha's Story",
+        "ja-JP": "アンシャの物語",
+        "en-GB": "Ansha's Story",
+        "fr-FR": "Ansha's Story",
+        "fr-CA": "Ansha's Story",
+        "de-DE": "Ansha's Story",
+        "nl-NL": "Ansha's Story",
+        "it-IT": "Ansha's Story",
+        "pt-PT": "Ansha's Story",
+        "pt-BR": "Ansha's Story",
+        "es-ES": "Ansha's Story",
+        "es-MX": "Ansha's Story",
+        "ru-RU": "Ansha's Story",
+        "ko-KR": "Ansha's Story",
+        "zh-CN": "Ansha's Story",
+        "zh-TW": "Ansha's Story"
+      }
+    },
+    {
       "id": "b206d046-58ae-4e22-bf5d-c464de73fb10",
       "name": {
         "en-US": "Lumiose City (Rouge District)",
@@ -2394,6 +2835,153 @@
         "ko-KR": "Battle! (Mewtwo)",
         "zh-CN": "Battle! (Mewtwo)",
         "zh-TW": "Battle! (Mewtwo)"
+      }
+    },
+    {
+      "id": "d7ae4547-8371-4cca-82e5-e59a4dafd1b2",
+      "name": {
+        "en-US": "Battle! (Successor Korrina)",
+        "ja-JP": "戦闘！継承者コルニ",
+        "en-GB": "Battle! (Successor Korrina)",
+        "fr-FR": "Battle! (Successor Korrina)",
+        "fr-CA": "Battle! (Successor Korrina)",
+        "de-DE": "Battle! (Successor Korrina)",
+        "nl-NL": "Battle! (Successor Korrina)",
+        "it-IT": "Battle! (Successor Korrina)",
+        "pt-PT": "Battle! (Successor Korrina)",
+        "pt-BR": "Battle! (Successor Korrina)",
+        "es-ES": "Battle! (Successor Korrina)",
+        "es-MX": "Battle! (Successor Korrina)",
+        "ru-RU": "Battle! (Successor Korrina)",
+        "ko-KR": "Battle! (Successor Korrina)",
+        "zh-CN": "Battle! (Successor Korrina)",
+        "zh-TW": "Battle! (Successor Korrina)"
+      }
+    },
+    {
+      "id": "c9623138-927e-44fa-a76a-62d0e7c6be99",
+      "name": {
+        "en-US": "Battle! (Remarkable Pokémon)",
+        "ja-JP": "戦い:すごいポケモン",
+        "en-GB": "Battle! (Remarkable Pokémon)",
+        "fr-FR": "Battle! (Remarkable Pokémon)",
+        "fr-CA": "Battle! (Remarkable Pokémon)",
+        "de-DE": "Battle! (Remarkable Pokémon)",
+        "nl-NL": "Battle! (Remarkable Pokémon)",
+        "it-IT": "Battle! (Remarkable Pokémon)",
+        "pt-PT": "Battle! (Remarkable Pokémon)",
+        "pt-BR": "Battle! (Remarkable Pokémon)",
+        "es-ES": "Battle! (Remarkable Pokémon)",
+        "es-MX": "Battle! (Remarkable Pokémon)",
+        "ru-RU": "Battle! (Remarkable Pokémon)",
+        "ko-KR": "Battle! (Remarkable Pokémon)",
+        "zh-CN": "Battle! (Remarkable Pokémon)",
+        "zh-TW": "Battle! (Remarkable Pokémon)"
+      }
+    },
+    {
+      "id": "bd519fa4-cf9e-4fcc-b5ce-8abd6f8674ad",
+      "name": {
+        "en-US": "Battle! (Super-Ancient Pokémon)",
+        "ja-JP": "戦闘！超古代ポケモン",
+        "en-GB": "Battle! (Super-Ancient Pokémon)",
+        "fr-FR": "Battle! (Super-Ancient Pokémon)",
+        "fr-CA": "Battle! (Super-Ancient Pokémon)",
+        "de-DE": "Battle! (Super-Ancient Pokémon)",
+        "nl-NL": "Battle! (Super-Ancient Pokémon)",
+        "it-IT": "Battle! (Super-Ancient Pokémon)",
+        "pt-PT": "Battle! (Super-Ancient Pokémon)",
+        "pt-BR": "Battle! (Super-Ancient Pokémon)",
+        "es-ES": "Battle! (Super-Ancient Pokémon)",
+        "es-MX": "Battle! (Super-Ancient Pokémon)",
+        "ru-RU": "Battle! (Super-Ancient Pokémon)",
+        "ko-KR": "Battle! (Super-Ancient Pokémon)",
+        "zh-CN": "Battle! (Super-Ancient Pokémon)",
+        "zh-TW": "Battle! (Super-Ancient Pokémon)"
+      }
+    },
+    {
+      "id": "a495f22c-e1ed-4b9e-8fa3-ec77f1fd838a",
+      "name": {
+        "en-US": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "ja-JP": "戦闘！ゲンシカイキ～ゲンシカイキに勝利！",
+        "en-GB": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "fr-FR": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "fr-CA": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "de-DE": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "nl-NL": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "it-IT": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "pt-PT": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "pt-BR": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "es-ES": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "es-MX": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "ru-RU": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "ko-KR": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "zh-CN": "Battle! (Primal Reversion) + Victory! (Primal Reversion)",
+        "zh-TW": "Battle! (Primal Reversion) + Victory! (Primal Reversion)"
+      }
+    },
+    {
+      "id": "d11d1947-7c64-4b69-a35d-2b6b950006a7",
+      "name": {
+        "en-US": "The Lament of Falling Stars",
+        "ja-JP": "流星哀歌",
+        "en-GB": "The Lament of Falling Stars",
+        "fr-FR": "The Lament of Falling Stars",
+        "fr-CA": "The Lament of Falling Stars",
+        "de-DE": "The Lament of Falling Stars",
+        "nl-NL": "The Lament of Falling Stars",
+        "it-IT": "The Lament of Falling Stars",
+        "pt-PT": "The Lament of Falling Stars",
+        "pt-BR": "The Lament of Falling Stars",
+        "es-ES": "The Lament of Falling Stars",
+        "es-MX": "The Lament of Falling Stars",
+        "ru-RU": "The Lament of Falling Stars",
+        "ko-KR": "The Lament of Falling Stars",
+        "zh-CN": "The Lament of Falling Stars",
+        "zh-TW": "The Lament of Falling Stars"
+      }
+    },
+    {
+      "id": "1d963f65-b6e4-423c-baf7-acb43d2f962b",
+      "name": {
+        "en-US": "Battle! (Wild Pokémon)",
+        "ja-JP": "戦闘！野生ポケモン",
+        "en-GB": "Battle! (Wild Pokémon)",
+        "fr-FR": "Battle! (Wild Pokémon)",
+        "fr-CA": "Battle! (Wild Pokémon)",
+        "de-DE": "Battle! (Wild Pokémon)",
+        "nl-NL": "Battle! (Wild Pokémon)",
+        "it-IT": "Battle! (Wild Pokémon)",
+        "pt-PT": "Battle! (Wild Pokémon)",
+        "pt-BR": "Battle! (Wild Pokémon)",
+        "es-ES": "Battle! (Wild Pokémon)",
+        "es-MX": "Battle! (Wild Pokémon)",
+        "ru-RU": "Battle! (Wild Pokémon)",
+        "ko-KR": "Battle! (Wild Pokémon)",
+        "zh-CN": "Battle! (Wild Pokémon)",
+        "zh-TW": "Battle! (Wild Pokémon)"
+      }
+    },
+    {
+      "id": "1bd9378b-e974-4aee-888e-4dd44401f494",
+      "name": {
+        "en-US": "Battle! (Legendary Pokémon)",
+        "ja-JP": "戦闘！伝説のポケモン",
+        "en-GB": "Battle! (Legendary Pokémon)",
+        "fr-FR": "Battle! (Legendary Pokémon)",
+        "fr-CA": "Battle! (Legendary Pokémon)",
+        "de-DE": "Battle! (Legendary Pokémon)",
+        "nl-NL": "Battle! (Legendary Pokémon)",
+        "it-IT": "Battle! (Legendary Pokémon)",
+        "pt-PT": "Battle! (Legendary Pokémon)",
+        "pt-BR": "Battle! (Legendary Pokémon)",
+        "es-ES": "Battle! (Legendary Pokémon)",
+        "es-MX": "Battle! (Legendary Pokémon)",
+        "ru-RU": "Battle! (Legendary Pokémon)",
+        "ko-KR": "Battle! (Legendary Pokémon)",
+        "zh-CN": "Battle! (Legendary Pokémon)",
+        "zh-TW": "Battle! (Legendary Pokémon)"
       }
     },
     {
