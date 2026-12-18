@@ -1,0 +1,368 @@
+{
+  "nameEnUS": "Mario's Picross",
+  "id": "175f6a0f-55a1-4511-8136-6ee03777e642",
+  "hardware": "Game Boy",
+  "timestamp": 1797555659,
+  "name": {
+    "en-US": "Mario's Picross",
+    "ja-JP": "マリオのピクロス",
+    "en-GB": "Mario's Picross",
+    "fr-FR": "Mario's Picross",
+    "fr-CA": "Mario's Picross",
+    "de-DE": "Mario's Picross",
+    "nl-NL": "Mario's Picross",
+    "it-IT": "Mario's Picross",
+    "pt-PT": "Mario's Picross",
+    "pt-BR": "Mario's Picross",
+    "es-ES": "Mario's Picross",
+    "es-MX": "Mario's Picross",
+    "ru-RU": "Mario's Picross",
+    "ko-KR": "Mario's Picross",
+    "zh-CN": "Mario's Picross",
+    "zh-TW": "Mario's Picross"
+  },
+  "allTracksPlaylistId": "961d3667-5d35-42b8-8a2c-aff727ad5de4",
+  "tracks": [
+    {
+      "id": "f86c7ad3-8399-47cf-9e90-8e2754e3161b",
+      "name": {
+        "en-US": "Title Screen",
+        "ja-JP": "タイトル",
+        "en-GB": "Title Screen",
+        "fr-FR": "Title Screen",
+        "fr-CA": "Title Screen",
+        "de-DE": "Title Screen",
+        "nl-NL": "Title Screen",
+        "it-IT": "Title Screen",
+        "pt-PT": "Title Screen",
+        "pt-BR": "Title Screen",
+        "es-ES": "Title Screen",
+        "es-MX": "Title Screen",
+        "ru-RU": "Title Screen",
+        "ko-KR": "Title Screen",
+        "zh-CN": "Title Screen",
+        "zh-TW": "Title Screen"
+      }
+    },
+    {
+      "id": "646e61b7-8a55-4bbb-8c99-4ba25227497c",
+      "name": {
+        "en-US": "Game Select",
+        "ja-JP": "モード選択",
+        "en-GB": "Game Select",
+        "fr-FR": "Game Select",
+        "fr-CA": "Game Select",
+        "de-DE": "Game Select",
+        "nl-NL": "Game Select",
+        "it-IT": "Game Select",
+        "pt-PT": "Game Select",
+        "pt-BR": "Game Select",
+        "es-ES": "Game Select",
+        "es-MX": "Game Select",
+        "ru-RU": "Game Select",
+        "ko-KR": "Game Select",
+        "zh-CN": "Game Select",
+        "zh-TW": "Game Select"
+      }
+    },
+    {
+      "id": "ed495a8a-6dc1-45f7-b713-083529bf6174",
+      "name": {
+        "en-US": "Picross BGM (How to Play)",
+        "ja-JP": "ピクロスBGM（あそびかた）",
+        "en-GB": "Picross BGM (How to Play)",
+        "fr-FR": "Picross BGM (How to Play)",
+        "fr-CA": "Picross BGM (How to Play)",
+        "de-DE": "Picross BGM (How to Play)",
+        "nl-NL": "Picross BGM (How to Play)",
+        "it-IT": "Picross BGM (How to Play)",
+        "pt-PT": "Picross BGM (How to Play)",
+        "pt-BR": "Picross BGM (How to Play)",
+        "es-ES": "Picross BGM (How to Play)",
+        "es-MX": "Picross BGM (How to Play)",
+        "ru-RU": "Picross BGM (How to Play)",
+        "ko-KR": "Picross BGM (How to Play)",
+        "zh-CN": "Picross BGM (How to Play)",
+        "zh-TW": "Picross BGM (How to Play)"
+      }
+    },
+    {
+      "id": "713ca8ce-09b1-46b0-818b-cd21ca7f8484",
+      "name": {
+        "en-US": "Picross Select (Easy Picross / Kinoko Course)",
+        "ja-JP": "ピクロス選択（やさしいピクロス・キノコ コース）",
+        "en-GB": "Picross Select (Easy Picross / Kinoko Course)",
+        "fr-FR": "Picross Select (Easy Picross / Kinoko Course)",
+        "fr-CA": "Picross Select (Easy Picross / Kinoko Course)",
+        "de-DE": "Picross Select (Easy Picross / Kinoko Course)",
+        "nl-NL": "Picross Select (Easy Picross / Kinoko Course)",
+        "it-IT": "Picross Select (Easy Picross / Kinoko Course)",
+        "pt-PT": "Picross Select (Easy Picross / Kinoko Course)",
+        "pt-BR": "Picross Select (Easy Picross / Kinoko Course)",
+        "es-ES": "Picross Select (Easy Picross / Kinoko Course)",
+        "es-MX": "Picross Select (Easy Picross / Kinoko Course)",
+        "ru-RU": "Picross Select (Easy Picross / Kinoko Course)",
+        "ko-KR": "Picross Select (Easy Picross / Kinoko Course)",
+        "zh-CN": "Picross Select (Easy Picross / Kinoko Course)",
+        "zh-TW": "Picross Select (Easy Picross / Kinoko Course)"
+      }
+    },
+    {
+      "id": "c5473098-3744-4efd-80da-5eb285d83d30",
+      "name": {
+        "en-US": "Picross BGM (Easy Picross)",
+        "ja-JP": "ピクロスBGM（やさしいピクロス）",
+        "en-GB": "Picross BGM (Easy Picross)",
+        "fr-FR": "Picross BGM (Easy Picross)",
+        "fr-CA": "Picross BGM (Easy Picross)",
+        "de-DE": "Picross BGM (Easy Picross)",
+        "nl-NL": "Picross BGM (Easy Picross)",
+        "it-IT": "Picross BGM (Easy Picross)",
+        "pt-PT": "Picross BGM (Easy Picross)",
+        "pt-BR": "Picross BGM (Easy Picross)",
+        "es-ES": "Picross BGM (Easy Picross)",
+        "es-MX": "Picross BGM (Easy Picross)",
+        "ru-RU": "Picross BGM (Easy Picross)",
+        "ko-KR": "Picross BGM (Easy Picross)",
+        "zh-CN": "Picross BGM (Easy Picross)",
+        "zh-TW": "Picross BGM (Easy Picross)"
+      }
+    },
+    {
+      "id": "74b94530-6aa9-45d3-b78b-f32bb857efbe",
+      "name": {
+        "en-US": "Picross Finished",
+        "ja-JP": "ピクロス完成",
+        "en-GB": "Picross Finished",
+        "fr-FR": "Picross Finished",
+        "fr-CA": "Picross Finished",
+        "de-DE": "Picross Finished",
+        "nl-NL": "Picross Finished",
+        "it-IT": "Picross Finished",
+        "pt-PT": "Picross Finished",
+        "pt-BR": "Picross Finished",
+        "es-ES": "Picross Finished",
+        "es-MX": "Picross Finished",
+        "ru-RU": "Picross Finished",
+        "ko-KR": "Picross Finished",
+        "zh-CN": "Picross Finished",
+        "zh-TW": "Picross Finished"
+      }
+    },
+    {
+      "id": "a75382a0-9922-44b4-9d41-16e6ddfa5916",
+      "name": {
+        "en-US": "Picross Finished Fanfare",
+        "ja-JP": "ピクロス完成ファンファーレ",
+        "en-GB": "Picross Finished Fanfare",
+        "fr-FR": "Picross Finished Fanfare",
+        "fr-CA": "Picross Finished Fanfare",
+        "de-DE": "Picross Finished Fanfare",
+        "nl-NL": "Picross Finished Fanfare",
+        "it-IT": "Picross Finished Fanfare",
+        "pt-PT": "Picross Finished Fanfare",
+        "pt-BR": "Picross Finished Fanfare",
+        "es-ES": "Picross Finished Fanfare",
+        "es-MX": "Picross Finished Fanfare",
+        "ru-RU": "Picross Finished Fanfare",
+        "ko-KR": "Picross Finished Fanfare",
+        "zh-CN": "Picross Finished Fanfare",
+        "zh-TW": "Picross Finished Fanfare"
+      }
+    },
+    {
+      "id": "1892a540-e2e7-4a24-9e04-7b5df2a88a06",
+      "name": {
+        "en-US": "Course Clear (Easy Picross / Kinoko Course)",
+        "ja-JP": "コースクリア（やさしいピクロス・キノコ コース）",
+        "en-GB": "Course Clear (Easy Picross / Kinoko Course)",
+        "fr-FR": "Course Clear (Easy Picross / Kinoko Course)",
+        "fr-CA": "Course Clear (Easy Picross / Kinoko Course)",
+        "de-DE": "Course Clear (Easy Picross / Kinoko Course)",
+        "nl-NL": "Course Clear (Easy Picross / Kinoko Course)",
+        "it-IT": "Course Clear (Easy Picross / Kinoko Course)",
+        "pt-PT": "Course Clear (Easy Picross / Kinoko Course)",
+        "pt-BR": "Course Clear (Easy Picross / Kinoko Course)",
+        "es-ES": "Course Clear (Easy Picross / Kinoko Course)",
+        "es-MX": "Course Clear (Easy Picross / Kinoko Course)",
+        "ru-RU": "Course Clear (Easy Picross / Kinoko Course)",
+        "ko-KR": "Course Clear (Easy Picross / Kinoko Course)",
+        "zh-CN": "Course Clear (Easy Picross / Kinoko Course)",
+        "zh-TW": "Course Clear (Easy Picross / Kinoko Course)"
+      }
+    },
+    {
+      "id": "e338dc3d-14f6-445c-b717-d857897a41f2",
+      "name": {
+        "en-US": "Course Select",
+        "ja-JP": "コース選択",
+        "en-GB": "Course Select",
+        "fr-FR": "Course Select",
+        "fr-CA": "Course Select",
+        "de-DE": "Course Select",
+        "nl-NL": "Course Select",
+        "it-IT": "Course Select",
+        "pt-PT": "Course Select",
+        "pt-BR": "Course Select",
+        "es-ES": "Course Select",
+        "es-MX": "Course Select",
+        "ru-RU": "Course Select",
+        "ko-KR": "Course Select",
+        "zh-CN": "Course Select",
+        "zh-TW": "Course Select"
+      }
+    },
+    {
+      "id": "fd37ed79-961b-468d-9c4b-6cda106bc745",
+      "name": {
+        "en-US": "Picross BGM (Kinoko Course)",
+        "ja-JP": "ピクロスBGM（キノコ コース）",
+        "en-GB": "Picross BGM (Kinoko Course)",
+        "fr-FR": "Picross BGM (Kinoko Course)",
+        "fr-CA": "Picross BGM (Kinoko Course)",
+        "de-DE": "Picross BGM (Kinoko Course)",
+        "nl-NL": "Picross BGM (Kinoko Course)",
+        "it-IT": "Picross BGM (Kinoko Course)",
+        "pt-PT": "Picross BGM (Kinoko Course)",
+        "pt-BR": "Picross BGM (Kinoko Course)",
+        "es-ES": "Picross BGM (Kinoko Course)",
+        "es-MX": "Picross BGM (Kinoko Course)",
+        "ru-RU": "Picross BGM (Kinoko Course)",
+        "ko-KR": "Picross BGM (Kinoko Course)",
+        "zh-CN": "Picross BGM (Kinoko Course)",
+        "zh-TW": "Picross BGM (Kinoko Course)"
+      }
+    },
+    {
+      "id": "2893962d-491b-46a6-b602-04d6d123e1a3",
+      "name": {
+        "en-US": "Game Over",
+        "ja-JP": "ゲームオーバー",
+        "en-GB": "Game Over",
+        "fr-FR": "Game Over",
+        "fr-CA": "Game Over",
+        "de-DE": "Game Over",
+        "nl-NL": "Game Over",
+        "it-IT": "Game Over",
+        "pt-PT": "Game Over",
+        "pt-BR": "Game Over",
+        "es-ES": "Game Over",
+        "es-MX": "Game Over",
+        "ru-RU": "Game Over",
+        "ko-KR": "Game Over",
+        "zh-CN": "Game Over",
+        "zh-TW": "Game Over"
+      }
+    },
+    {
+      "id": "fed6ada2-190b-4c87-afd6-97027af24319",
+      "name": {
+        "en-US": "Picross Select (Star Course)",
+        "ja-JP": "ピクロス選択（スター コース）",
+        "en-GB": "Picross Select (Star Course)",
+        "fr-FR": "Picross Select (Star Course)",
+        "fr-CA": "Picross Select (Star Course)",
+        "de-DE": "Picross Select (Star Course)",
+        "nl-NL": "Picross Select (Star Course)",
+        "it-IT": "Picross Select (Star Course)",
+        "pt-PT": "Picross Select (Star Course)",
+        "pt-BR": "Picross Select (Star Course)",
+        "es-ES": "Picross Select (Star Course)",
+        "es-MX": "Picross Select (Star Course)",
+        "ru-RU": "Picross Select (Star Course)",
+        "ko-KR": "Picross Select (Star Course)",
+        "zh-CN": "Picross Select (Star Course)",
+        "zh-TW": "Picross Select (Star Course)"
+      }
+    },
+    {
+      "id": "4c69d1db-be60-45d9-ba23-910abe74e8f1",
+      "name": {
+        "en-US": "Picross BGM (Star Course)",
+        "ja-JP": "ピクロスBGM（スター コース）",
+        "en-GB": "Picross BGM (Star Course)",
+        "fr-FR": "Picross BGM (Star Course)",
+        "fr-CA": "Picross BGM (Star Course)",
+        "de-DE": "Picross BGM (Star Course)",
+        "nl-NL": "Picross BGM (Star Course)",
+        "it-IT": "Picross BGM (Star Course)",
+        "pt-PT": "Picross BGM (Star Course)",
+        "pt-BR": "Picross BGM (Star Course)",
+        "es-ES": "Picross BGM (Star Course)",
+        "es-MX": "Picross BGM (Star Course)",
+        "ru-RU": "Picross BGM (Star Course)",
+        "ko-KR": "Picross BGM (Star Course)",
+        "zh-CN": "Picross BGM (Star Course)",
+        "zh-TW": "Picross BGM (Star Course)"
+      }
+    },
+    {
+      "id": "4f2d279f-fc20-4ab5-bfa1-63bc07990191",
+      "name": {
+        "en-US": "Course Clear (Star Course)",
+        "ja-JP": "コースクリア（スター コース）",
+        "en-GB": "Course Clear (Star Course)",
+        "fr-FR": "Course Clear (Star Course)",
+        "fr-CA": "Course Clear (Star Course)",
+        "de-DE": "Course Clear (Star Course)",
+        "nl-NL": "Course Clear (Star Course)",
+        "it-IT": "Course Clear (Star Course)",
+        "pt-PT": "Course Clear (Star Course)",
+        "pt-BR": "Course Clear (Star Course)",
+        "es-ES": "Course Clear (Star Course)",
+        "es-MX": "Course Clear (Star Course)",
+        "ru-RU": "Course Clear (Star Course)",
+        "ko-KR": "Course Clear (Star Course)",
+        "zh-CN": "Course Clear (Star Course)",
+        "zh-TW": "Course Clear (Star Course)"
+      }
+    },
+    {
+      "id": "923c71b7-a27f-4855-ae5d-06f6452e9d74",
+      "name": {
+        "en-US": "Time Trial Ranking",
+        "ja-JP": "タイムトライアルランキング",
+        "en-GB": "Time Trial Ranking",
+        "fr-FR": "Time Trial Ranking",
+        "fr-CA": "Time Trial Ranking",
+        "de-DE": "Time Trial Ranking",
+        "nl-NL": "Time Trial Ranking",
+        "it-IT": "Time Trial Ranking",
+        "pt-PT": "Time Trial Ranking",
+        "pt-BR": "Time Trial Ranking",
+        "es-ES": "Time Trial Ranking",
+        "es-MX": "Time Trial Ranking",
+        "ru-RU": "Time Trial Ranking",
+        "ko-KR": "Time Trial Ranking",
+        "zh-CN": "Time Trial Ranking",
+        "zh-TW": "Time Trial Ranking"
+      }
+    },
+    {
+      "id": "1903ba45-4857-4346-9aae-704024470c50",
+      "name": {
+        "en-US": "Picross BGM (Time Trial)",
+        "ja-JP": "ピクロスBGM（タイムトライアル）",
+        "en-GB": "Picross BGM (Time Trial)",
+        "fr-FR": "Picross BGM (Time Trial)",
+        "fr-CA": "Picross BGM (Time Trial)",
+        "de-DE": "Picross BGM (Time Trial)",
+        "nl-NL": "Picross BGM (Time Trial)",
+        "it-IT": "Picross BGM (Time Trial)",
+        "pt-PT": "Picross BGM (Time Trial)",
+        "pt-BR": "Picross BGM (Time Trial)",
+        "es-ES": "Picross BGM (Time Trial)",
+        "es-MX": "Picross BGM (Time Trial)",
+        "ru-RU": "Picross BGM (Time Trial)",
+        "ko-KR": "Picross BGM (Time Trial)",
+        "zh-CN": "Picross BGM (Time Trial)",
+        "zh-TW": "Picross BGM (Time Trial)"
+      }
+    }
+  ],
+  "localesWithDistinctTrackNames": [
+    "en-US",
+    "ja-JP"
+  ],
+  "localesWithDistinctTrackNamesCount": 2
+}
